@@ -1,0 +1,2 @@
+Este projeto recebeu forma pelo seguinte layout visto no vídeo: https://youtu.be/hPze5_OYqBw?si=sDnFE5f2gmP5sCQE&t=209
+Diretório das pastas contendo as imagens: https://github.com/gustavoguanabara/html-css/tree/16b33c93740ac00b66d93f3cb9f7fcb6aeb5feb6/desafios/modulo-04/d013
